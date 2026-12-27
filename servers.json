@@ -1,0 +1,17 @@
+[
+  {
+    "number": 1,
+    "name": "Смоленск",
+    "color": "FF0000",
+    "status": 1,
+    "recommend": true,
+    "new": true,
+    "ip": "91.219.149.29",
+    "host": "91.219.149.29",
+    "url": "91.219.149.29",
+    "port": 1412,
+    "id": 1,
+    "online": 1,
+    "maxonline": 50
+  }
+]
